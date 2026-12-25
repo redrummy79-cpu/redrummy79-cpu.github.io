@@ -1,0 +1,13 @@
+[[ACCOUNTS]]
+address = "rGhJfZBLQFapYkaPQYDBVXfnhecDkneufd"
+desc = "XRPQuant Wizard (QWIZ) Token Issuer"
+
+[[CURRENCIES]]
+code = "QWIZ"
+issuer = "rGhJfZBLQFapYkaPQYDBVXfnhecDkneufd"
+network = "main"
+display_decimals = 6
+name = "XRPQuant Wizard"
+desc = "XRPQuant Wizard (QWIZ) — XRPL meme coin"
+icon = "https://redrummy79-cpu.github.io/qwiz-logo.jpg"
+asset_class = "cryptocurrency"
