@@ -2,6 +2,20 @@
 address = "rGhJfZBLQFapYkaPQYDBVXfnhecDkneufd"
 desc = "XRPQuant Wizard (QWIZ) Token Issuer"
 
+[[ISSUERS]]
+address = "rGhJfZBLQFapYkaPQYDBVXfnhecDkneufd"
+name = "XRPQuant Wizard"
+desc = "XRPQuant Wizard (QWIZ) Token Issuer"
+icon = "https://redrummy79-cpu.github.io/qwiz-logo.png"
+
+[[TOKENS]]
+currency = "5157495A00000000000000000000000000000000"
+issuer = "rGhJfZBLQFapYkaPQYDBVXfnhecDkneufd"
+name = "XRPQuant Wizard"
+desc = "XRPQuant Wizard (QWIZ) — XRPL meme coin"
+icon = "https://redrummy79-cpu.github.io/qwiz-logo.png"
+asset_class = "cryptocurrency"
+
 [[CURRENCIES]]
 code = "QWIZ"
 issuer = "rGhJfZBLQFapYkaPQYDBVXfnhecDkneufd"
@@ -9,5 +23,5 @@ network = "main"
 display_decimals = 6
 name = "XRPQuant Wizard"
 desc = "XRPQuant Wizard (QWIZ) — XRPL meme coin"
-icon = "https://redrummy79-cpu.github.io/qwiz-logo.jpg"
+icon = "https://redrummy79-cpu.github.io/qwiz-logo.png"
 asset_class = "cryptocurrency"
